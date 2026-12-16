@@ -194,7 +194,7 @@
             <img src='image/bandeau_region_magenta_top.svg'>
           </div>
           <div class='story'><img src='image/patrimoine_magenta.svg' style='margin-top:-1%;width:3%'>KARTENN STORY<img src='image/patrimoine_magenta.svg' style='margin-top:-1%;width:3%'></div>
-           <div id='titre' class='title'> <?="La grande troménie 2025"?> </div>  
+           <div id='titre' class='title'> <?="La petite troménie 2025"?> </div>  
             <div class='subtitle'> <?="les huttes du parcours de la grande troménie "?> </div>
             <div class='parcours'>
             <img src=<?='image/grande_tromenie.jpg'?> style='width:100%;margin:10px 0px 10px 0px;'>
