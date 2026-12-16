@@ -1,0 +1,58 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-12">
+      <h2>{{titre}}</h2>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <figure class="figure">
+        <img src="{{image1}}" class="figure-img img-fluid image-popup" alt="Image">
+        <figcaption class="figure-caption text-end credit">
+          {{legende1}}
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      {{description}}
+    </div>
+  </div>
+
+  <div class="ks-xs">
+    <div class="ks-bottom btn-group d-flex" role="group">
+      <a class="ks-btn btn btn-secondary flex-fill"
+         href="#"
+         onclick="document.querySelector('#splash').style.display = 'block'; return false;">
+        Accueil
+      </a>
+
+      <a class="ks-btn btn btn-secondary flex-fill"
+         href="stories/ligne7/credits.html"
+         data-bs-toggle="modal"
+         data-bs-target="#panel-infos">
+        Crédits
+      </a>
+
+      <a class="ks-btn btn btn-secondary flex-fill"
+         href="#"
+         data-bs-toggle="modal"
+         data-bs-target="#myModal"
+         data-modal-title="Descriptif"
+         data-modal-body="{{resume}}">
+        Résumé
+      </a>
+
+      <a class="ks-btn btn btn-secondary flex-fill"
+         title="Ouvrir dans une nouvelle fenêtre"
+         href="{{lien_dossier}}"
+         target="_blank"
+         rel="noopener">
+        En savoir plus
+      </a>
+    </div>
+  </div>
+</div>
